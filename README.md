@@ -1,17 +1,11 @@
 # Gym API (FastAPI + PostgreSQL)
 
-Implementasi REST API berdasarkan skema `debug_body_gym.sql`.
-
-## Struktur Proyek
-- `.env.example` — Template konfigurasi PostgreSQL localhost
-- `db.py` — Koneksi PostgreSQL menggunakan `psycopg` + `python-dotenv`
-- `schemas.py` — Validasi request/response Pydantic
-- `main.py` — Endpoint CRUD & JOIN
-- `postman_collection.json` — Koleksi pengujian Postman
+Penulis: Muhammad Cahaya Adiransyah Tasman - 10124801  
+Repository: https://github.com/adiransyah
 
 ## Menjalankan
-1. Buat database PostgreSQL `gym_db` lalu jalankan `debug_body_gym.sql`.
-2. Salin `.env.example` menjadi `.env` dan sesuaikan kredensial.
-3. Install dependensi: `pip install -r requirements.txt`
-4. Jalankan server: `uvicorn main:app --reload --host 0.0.0.0 --port 8000`
-5. Buka `http://localhost:8000/docs` atau gunakan Postman.
+1. Salin `.env.example` menjadi `.env` dan isi `DB_PASSWORD`.
+2. Pastikan skema `debug_body_gym.sql` sudah di-import ke database PostgreSQL di `localhost:5432` (`DB_NAME=postgres`, atau ubah sesuai database Anda).
+3. `pip install -r requirements.txt`
+4. `uvicorn main:app --reload --host 0.0.0.0 --port 8000`
+5. Import `postman_collection.json` ke Postman untuk pengujian.
