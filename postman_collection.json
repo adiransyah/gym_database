@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "Tugas Kelompok - Gym API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Create Plan (POST)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"plan_name\": \"Paket 6 Bulan\",\n  \"duration_months\": 6,\n  \"price\": 1800000.00,\n  \"description\": \"Akses penuh 6 bulan\"\n}"
+        },
+        "url": "http://localhost:8000/plans"
+      }
+    },
+    {
+      "name": "2a. Get All Plans (GET)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/plans"
+      }
+    },
+    {
+      "name": "2b. Get Plan by ID (GET)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/plans/1"
+      }
+    },
+    {
+      "name": "1. Update Plan (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"price\": 1750000.00\n}"
+        },
+        "url": "http://localhost:8000/plans/4"
+      }
+    },
+    {
+      "name": "1. Delete Plan (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8000/plans/4"
+      }
+    },
+    {
+      "name": "3a. Get All Members & Subscriptions (GET)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/members/subscriptions"
+      }
+    },
+    {
+      "name": "3b. Get Member Subscriptions by ID (GET)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/members/2/subscriptions"
+      }
+    }
+  ]
+}
